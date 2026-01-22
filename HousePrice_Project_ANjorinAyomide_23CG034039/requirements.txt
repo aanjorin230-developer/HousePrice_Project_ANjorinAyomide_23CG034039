@@ -1,0 +1,9 @@
+Flask
+pandas
+numpy
+scikit-learn
+joblib
+gunicorn
+
+# Optional: Uncomment if using Streamlit instead
+# streamlit==1.29.0
